@@ -52,7 +52,7 @@ export default function Navigation() {
               <button
                 key={link.href}
                 onClick={() => handleNavClick(link.href)}
-                className="nav-link hover:text-cyber-blue text-white dark:text-white transition-colors duration-300"
+                className="nav-link hover:text-cyber-blue text-white dark:text-white transition-colors duration-300 font-medium"
               >
                 {link.label}
               </button>

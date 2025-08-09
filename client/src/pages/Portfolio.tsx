@@ -22,7 +22,7 @@ export default function Portfolio() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-cyber-dark dark:bg-cyber-dark text-white dark:text-white transition-all duration-500 font-roboto">
+    <div className="min-h-screen bg-background dark:bg-cyber-dark text-foreground dark:text-white transition-all duration-500 font-roboto">
       <ParticleBackground />
       <Navigation />
       <Hero />
