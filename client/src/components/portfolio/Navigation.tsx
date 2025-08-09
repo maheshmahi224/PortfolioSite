@@ -43,7 +43,6 @@ export default function Navigation() {
         <div className="flex justify-between items-center">
           {/* Logo */}
           <div className="text-2xl font-bold text-cyber-blue">
-            <span className="animate-glow">tharak-cyber-light</span>
           </div>
 
           {/* Desktop Navigation */}
