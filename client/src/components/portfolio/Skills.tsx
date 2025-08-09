@@ -32,10 +32,10 @@ export default function Skills() {
   }, []);
 
   return (
-    <section id="skills" className="py-20 bg-gray-50 dark:bg-gray-900 transition-all duration-500" ref={sectionRef}>
+    <section id="skills" className="py-20 bg-gray-900 transition-all duration-500" ref={sectionRef}>
       <div className="container mx-auto px-6">
         <div className="fade-in-section opacity-0 max-w-6xl mx-auto">
-          <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-gray-900 dark:text-white">
+          <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-white">
             Technical <span className="text-cyber-blue">Skills</span>
           </h2>
 
@@ -45,14 +45,14 @@ export default function Skills() {
               return (
                 <div
                   key={skill.name}
-                  className="bg-white dark:bg-cyber-card p-6 rounded-2xl border border-gray-200 dark:border-cyber-blue/20 hover:border-cyber-blue/40 transition-all duration-300 hover:shadow-lg hover:shadow-cyber-blue/10"
+                  className="bg-cyber-card p-6 rounded-2xl border border-cyber-blue/20 hover:border-cyber-blue/40 transition-all duration-300 hover:shadow-lg hover:shadow-cyber-blue/10"
                 >
                   <div className="flex items-center justify-between mb-4">
                     <div className="flex items-center space-x-3">
                       <div className="p-2 bg-gradient-to-r from-cyber-blue/20 to-cyber-blue-dark/20 rounded-lg">
                         <IconComponent className="h-5 w-5 text-cyber-blue" />
                       </div>
-                      <h3 className="text-xl font-semibold text-gray-900 dark:text-white">
+                      <h3 className="text-xl font-semibold text-white">
                         {skill.name}
                       </h3>
                     </div>
@@ -61,7 +61,7 @@ export default function Skills() {
                     </span>
                   </div>
 
-                  <div className="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-3 overflow-hidden">
+                  <div className="w-full bg-gray-700 rounded-full h-3 overflow-hidden">
                     <div
                       className={`skill-bar-fill h-full rounded-full transition-all duration-1000 ease-out ${
                         isVisible ? '' : 'w-0'
@@ -79,7 +79,7 @@ export default function Skills() {
 
           {/* Additional Skills */}
           <div className="mt-12 text-center">
-            <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">
+            <h3 className="text-2xl font-bold text-white mb-6">
               Also Familiar With
             </h3>
             <div className="flex flex-wrap justify-center gap-4">

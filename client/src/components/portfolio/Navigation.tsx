@@ -1,10 +1,8 @@
 import { useState, useEffect } from "react";
-import { Moon, Sun, Menu, X } from "lucide-react";
-import { useTheme } from "@/components/ThemeProvider";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export default function Navigation() {
-  const { theme, toggleTheme } = useTheme();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
@@ -37,7 +35,7 @@ export default function Navigation() {
 
   return (
     <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-      isScrolled ? 'bg-cyber-dark/90 dark:bg-cyber-dark/90 backdrop-blur-md' : 'bg-transparent'
+      isScrolled ? 'bg-cyber-dark/90 backdrop-blur-md' : 'bg-transparent'
     } border-b border-cyber-blue/20`}>
       <div className="container mx-auto px-6 py-4">
         <div className="flex justify-between items-center">
@@ -51,28 +49,15 @@ export default function Navigation() {
               <button
                 key={link.href}
                 onClick={() => handleNavClick(link.href)}
-                className="nav-link hover:text-cyber-blue dark:text-white transition-colors duration-300 font-medium text-[#ffffff]"
+                className="nav-link hover:text-cyber-blue text-white transition-colors duration-300 font-medium"
               >
                 {link.label}
               </button>
             ))}
           </div>
 
-          {/* Theme Toggle & Mobile Menu */}
+          {/* Mobile Menu */}
           <div className="flex items-center space-x-4">
-            <Button
-              variant="ghost"
-              size="icon"
-              onClick={toggleTheme}
-              className="p-2 rounded-lg bg-cyber-card hover:bg-cyber-blue/20 transition-all duration-300"
-            >
-              {theme === 'dark' ? (
-                <Sun className="h-5 w-5 text-cyber-blue" />
-              ) : (
-                <Moon className="h-5 w-5 text-cyber-blue" />
-              )}
-            </Button>
-
             {/* Mobile Menu Button */}
             <Button
               variant="ghost"

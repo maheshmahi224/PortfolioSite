@@ -55,10 +55,10 @@ export default function Certifications() {
   };
 
   return (
-    <section id="certifications" className="py-20 bg-gray-50 dark:bg-gray-900 transition-all duration-500">
+    <section id="certifications" className="py-20 bg-gray-900 transition-all duration-500">
       <div className="container mx-auto px-6">
         <div className="fade-in-section opacity-0 max-w-6xl mx-auto">
-          <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-gray-900 dark:text-white">
+          <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-white">
             <span className="text-cyber-blue">Certifications</span> & Achievements
           </h2>
 
@@ -72,7 +72,7 @@ export default function Certifications() {
                   className={`p-8 rounded-2xl transition-all duration-300 ${
                     cert.isHolographic
                       ? 'holographic-cert animate-hologram relative overflow-hidden'
-                      : 'bg-white dark:bg-cyber-card border border-gray-200 dark:border-cyber-blue/20 hover:border-cyber-blue/40'
+                      : 'bg-cyber-card border border-cyber-blue/20 hover:border-cyber-blue/40'
                   }`}
                   onMouseMove={cert.isHolographic ? handleMouseMove : undefined}
                   onMouseLeave={cert.isHolographic ? handleMouseLeave : undefined}
@@ -90,19 +90,19 @@ export default function Certifications() {
                     </div>
                     
                     <h3 className={`text-xl font-bold mb-2 ${
-                      cert.isHolographic ? 'text-cyber-blue' : 'text-gray-900 dark:text-cyber-blue'
+                      cert.isHolographic ? 'text-cyber-blue' : 'text-cyber-blue'
                     }`}>
                       {cert.title}
                     </h3>
                     
                     <p className={`mb-2 ${
-                      cert.isHolographic ? 'text-gray-300' : 'text-gray-600 dark:text-gray-300'
+                      cert.isHolographic ? 'text-gray-300' : 'text-gray-300'
                     }`}>
                       {cert.provider}
                     </p>
                     
                     <p className={`text-sm mb-4 ${
-                      cert.isHolographic ? 'text-gray-400' : 'text-gray-500 dark:text-gray-400'
+                      cert.isHolographic ? 'text-gray-400' : 'text-gray-400'
                     }`}>
                       {cert.year}
                     </p>
