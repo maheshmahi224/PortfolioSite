@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Lato:wght@300;400;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(210, 25%, 7.8431%);
+  --card: hsl(180, 6.6667%, 97.0588%);
+  --card-foreground: hsl(210, 25%, 7.8431%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(210, 25%, 7.8431%);
+  --primary: hsl(203.8863, 88.2845%, 53.1373%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(210, 25%, 7.8431%);
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --muted: hsl(240, 1.9608%, 90%);
+  --muted-foreground: hsl(210, 25%, 7.8431%);
+  --accent: hsl(211.5789, 51.3514%, 92.7451%);
+  --accent-foreground: hsl(203.8863, 88.2845%, 53.1373%);
+  --destructive: hsl(356.3033, 90.5579%, 54.3137%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(201.4286, 30.4348%, 90.9804%);
+  --input: hsl(200, 23.0769%, 97.4510%);
+  --ring: hsl(202.8169, 89.1213%, 53.1373%);
+  --cyber-blue: hsl(195, 100%, 50%);
+  --cyber-blue-dark: hsl(195, 100%, 40%);
+  --cyber-dark: hsl(0, 0%, 3.9216%);
+  --cyber-card: hsl(0, 0%, 10.1961%);
+  --cyber-accent: hsl(195, 100%, 75%);
+  --font-sans: 'Roboto', 'Lato', sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 1.3rem;
+}
+
+.dark {
+  --background: hsl(0, 0%, 3.9216%);
+  --foreground: hsl(200, 6.6667%, 91.1765%);
+  --card: hsl(0, 0%, 10.1961%);
+  --card-foreground: hsl(0, 0%, 85.0980%);
+  --popover: hsl(0, 0%, 3.9216%);
+  --popover-foreground: hsl(200, 6.6667%, 91.1765%);
+  --primary: hsl(195, 100%, 50%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(195, 100%, 95%);
+  --secondary-foreground: hsl(210, 25%, 7.8431%);
+  --muted: hsl(0, 0%, 9.4118%);
+  --muted-foreground: hsl(210, 3.3898%, 46.2745%);
+  --accent: hsl(195, 100%, 10%);
+  --accent-foreground: hsl(195, 100%, 50%);
+  --destructive: hsl(356.3033, 90.5579%, 54.3137%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(210, 5.2632%, 14.9020%);
+  --input: hsl(207.6923, 27.6596%, 18.4314%);
+  --ring: hsl(195, 100%, 50%);
+  --cyber-blue: hsl(195, 100%, 50%);
+  --cyber-blue-dark: hsl(195, 100%, 40%);
+  --cyber-dark: hsl(0, 0%, 3.9216%);
+  --cyber-card: hsl(0, 0%, 10.1961%);
+  --cyber-accent: hsl(195, 100%, 75%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    font-family: var(--font-sans);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .glow-button {
+    @apply bg-gradient-to-r from-cyber-blue to-cyber-blue-dark text-white font-semibold transition-all duration-300;
+  }
+  
+  .glow-button:hover {
+    @apply scale-105;
+    box-shadow: 0 0 25px hsl(var(--cyber-blue) / 0.5);
+  }
+  
+  .cyber-grid {
+    background-image: 
+      linear-gradient(hsl(var(--cyber-blue) / 0.1) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--cyber-blue) / 0.1) 1px, transparent 1px);
+    background-size: 50px 50px;
+  }
+  
+  .holographic-cert {
+    background: linear-gradient(45deg, 
+      hsl(var(--cyber-blue) / 0.1), 
+      hsl(var(--cyber-blue) / 0.2), 
+      hsl(var(--cyber-blue-dark) / 0.1)
+    );
+    border: 2px solid hsl(var(--cyber-blue) / 0.4);
+    perspective: 1000px;
+    transform-style: preserve-3d;
+  }
+  
+  .skill-bar-fill {
+    @apply bg-gradient-to-r from-cyber-blue to-cyber-blue-dark transition-all duration-1000 ease-out;
+  }
+  
+  .project-card {
+    @apply transition-all duration-300;
+    transform-style: preserve-3d;
+  }
+  
+  .project-card:hover {
+    box-shadow: 0 15px 35px hsl(var(--cyber-blue) / 0.3);
+  }
+  
+  .nav-link {
+    @apply relative transition-all duration-300;
+  }
+  
+  .nav-link::after {
+    content: '';
+    @apply absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-cyber-blue to-cyber-blue-dark transition-all duration-300;
+  }
+  
+  .nav-link:hover::after {
+    @apply w-full;
+  }
+  
+  .animate-glow {
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+  
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .animate-hologram {
+    animation: hologram 4s ease-in-out infinite;
+  }
+  
+  .fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+  }
+  
+  .fade-in-left {
+    animation: fadeInLeft 0.8s ease-out forwards;
+  }
+  
+  .fade-in-right {
+    animation: fadeInRight 0.8s ease-out forwards;
+  }
+}
+
+@layer utilities {
+  .text-cyber-blue {
+    color: hsl(var(--cyber-blue));
+  }
+  
+  .text-cyber-blue-dark {
+    color: hsl(var(--cyber-blue-dark));
+  }
+  
+  .bg-cyber-dark {
+    background-color: hsl(var(--cyber-dark));
+  }
+  
+  .bg-cyber-card {
+    background-color: hsl(var(--cyber-card));
+  }
+  
+  .border-cyber-blue {
+    border-color: hsl(var(--cyber-blue));
+  }
+  
+  .from-cyber-blue {
+    --tw-gradient-from: hsl(var(--cyber-blue));
+  }
+  
+  .to-cyber-blue-dark {
+    --tw-gradient-to: hsl(var(--cyber-blue-dark));
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 20px hsl(var(--cyber-blue) / 0.25); }
+  to { box-shadow: 0 0 30px hsl(var(--cyber-blue) / 0.5), 0 0 40px hsl(var(--cyber-blue) / 0.25); }
+}
+
+@keyframes hologram {
+  0%, 100% { 
+    transform: rotateY(0deg) rotateX(5deg);
+    box-shadow: 0 0 30px hsl(var(--cyber-blue) / 0.4);
+  }
+  25% { 
+    transform: rotateY(10deg) rotateX(5deg);
+    box-shadow: 0 0 40px hsl(var(--cyber-blue) / 0.5);
+  }
+  50% { 
+    transform: rotateY(0deg) rotateX(-5deg);
+    box-shadow: 0 0 35px hsl(var(--cyber-blue) / 0.45);
+  }
+  75% { 
+    transform: rotateY(-10deg) rotateX(5deg);
+    box-shadow: 0 0 40px hsl(var(--cyber-blue) / 0.5);
+  }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
