@@ -1,0 +1,69 @@
+Design a futuristic, interactive portfolio website for G. Tharak Varma (“tharak-cyber-light”) with a Black & Light Blue cyber-tech theme in dark mode and a toggle to light mode. Use elegant sans-serif fonts (Roboto/Lato), gradient buttons (light blue → dark blue), glowing hover effects, and rich animations throughout.
+
+Personal Details:
+
+Name: G. Tharak Varma
+
+Tagline: “Tech Enthusiast | BTech Student | Cyber Security Explorer”
+
+Email: tharakvarma8@gmail.com
+
+Phone: 9063125997
+
+LinkedIn: (placeholder)
+
+About Me: “I am G. Tharak, a second-year BTech student at Scient Institute of Technology with a keen interest in Cyber Security and Web Development. I strive to learn and grow with each project, always pushing the limits of technology.”
+
+Education:
+
+SSC: TS Model School — 97%
+
+Intermediate: Sri Chaitanya Junior College — 96%
+
+BTech: Scient Institute of Technology (Second Year)
+
+Skills: HTML, CSS, Cyber Security, AI Tools (ChatGPT, Lovable, Gemini, Perplexity)
+
+Projects:
+
+Web Security System — HTML, CSS, JavaScript, Cyber Security Tools
+
+AI-Powered Chatbot — HTML, CSS, JavaScript, ChatGPT API
+
+Data Analytics Dashboard — Power BI, HTML, CSS
+
+Certifications:
+
+Cyber Security — Coursera (2024) (certificate image will be uploaded)
+
+HTML — Udemy (2023)
+
+Power BI — LinkedIn Learning (2024)
+
+Resume: Google Drive link (placeholder)
+
+Special Animations & Features:
+
+3D Holographic-Style Certificate Display: Cyber Security certificate appears in a glowing, rotating holographic frame with subtle depth motion and shimmer when hovered, unfolding details in a futuristic reveal.
+
+Dark ↔ Light Mode Toggle with animated smooth theme transitions.
+
+Scroll Animations: Slide, fade, and scale effects on each section.
+
+Hover Effects: Glow + scale on buttons, links, and project cards.
+
+Interactive Dot Background: Full-page canvas with animated dots that react to mouse movement, creating a parallax particle effect (like the attached screenshot).
+
+Micro-interactions:
+
+Skill bars fill from the center outward on scroll.
+
+Project cards tilt slightly toward the cursor.
+
+Holographic certificate responds to mouse movement.
+
+Floating Elements: Subtle moving cyber shapes and glowing lines for depth.
+
+Responsive Design: Works on all devices while keeping animations intact.
+
+Page-Load Animation: All sections fade in sequentially for engagement.
